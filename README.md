@@ -1,4 +1,4 @@
-﻿# SmartCRM
+﻿﻿# SmartCRM
 
 A multi-tenant Customer Relationship Management (CRM) application built to help organizations manage their customers, sales activities, teams, and daily workflows from a centralized workspace.
 
