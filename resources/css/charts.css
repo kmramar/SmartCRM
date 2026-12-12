@@ -1,0 +1,134 @@
+.analytics-chart {
+    width: 100%;
+    min-width: 0;
+}
+
+.analytics-chart .recharts-wrapper {
+    font-family: inherit;
+}
+
+.analytics-chart-tooltip {
+    min-width: 150px;
+    padding: 9px 11px;
+    border: 1px solid #dfe5f2;
+    border-radius: 9px;
+    background: #fff;
+    box-shadow: 0 10px 24px rgba(22, 33, 58, 0.14);
+    font-size: 12px;
+    color: #24314d;
+}
+
+.analytics-chart-tooltip-title {
+    margin-bottom: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #16213a;
+}
+
+.analytics-chart-tooltip-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 2px 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.analytics-chart-tooltip-dot {
+    width: 8px;
+    height: 8px;
+    flex: none;
+    border-radius: 999px;
+}
+
+.analytics-chart-tooltip-name {
+    flex: 1;
+    color: #5b6a87;
+}
+
+.analytics-chart-tooltip-row strong {
+    color: #16213a;
+}
+
+.analytics-donut {
+    display: grid;
+    grid-template-columns: minmax(150px, 0.9fr) minmax(160px, 1.1fr);
+    gap: 14px;
+    align-items: center;
+}
+
+.analytics-donut-chart {
+    position: relative;
+    min-width: 0;
+}
+
+.analytics-donut-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    pointer-events: none;
+    text-align: center;
+}
+
+.analytics-donut-center span {
+    font-size: 10px;
+    font-weight: 650;
+    letter-spacing: 0.04em;
+    color: #778398;
+    text-transform: uppercase;
+}
+
+.analytics-donut-center strong {
+    font-size: 20px;
+    font-weight: 750;
+    color: #16213a;
+    font-variant-numeric: tabular-nums;
+}
+
+.analytics-chart-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 12.5px;
+    color: #24314d;
+    min-width: 0;
+}
+
+.analytics-chart-legend li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.analytics-chart-legend-dot {
+    width: 9px;
+    height: 9px;
+    flex: none;
+    border-radius: 3px;
+}
+
+.analytics-chart-legend-label {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.analytics-chart-legend-pct {
+    color: #778398;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 560px) {
+    .analytics-donut {
+        grid-template-columns: 1fr;
+    }
+}
